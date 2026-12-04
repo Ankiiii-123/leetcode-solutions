@@ -1,25 +1,45 @@
+
+import java.util.*;
+
 class Solution {
     public int[] topKFrequent(int[] nums, int k) {
-      HashMap<Integer, Integer> map = new HashMap<>();
 
-        // Step 1: Count frequencies
+        HashMap<Integer, Integer> map = new HashMap<>();
+
+        // Count frequencies
         for (int num : nums) {
             map.put(num, map.getOrDefault(num, 0) + 1);
         }
 
-        // Step 2: Convert HashMap entries into a list
-        List<Map.Entry<Integer, Integer>> list =
-            new ArrayList<>(map.entrySet());
+        // Create frequency buckets
+        List<Integer>[] buckets = new List[nums.length + 1];
 
-        // Step 3: Sort by descending frequency
-        list.sort((a, b) -> b.getValue() - a.getValue());
+        // Populate buckets
+        for (int num : map.keySet()) {
+            int freq = map.get(num);
 
-        // Step 4: Create the answer array
+            if (buckets[freq] == null) {
+                buckets[freq] = new ArrayList<>();
+            }
+
+            buckets[freq].add(num);
+        }
+
+        // Extract top K elements
         int[] ans = new int[k];
+        int index = 0;
 
-        // Step 5: Retrieve top k elements
-        for (int i = 0; i < k; i++) {
-            ans[i] = list.get(i).getKey();
+        for (int i = buckets.length - 1; i >= 0; i--) {
+            if (buckets[i] != null) {
+                for (int num : buckets[i]) {
+                    ans[index] = num;
+                    index++;
+
+                    if (index == k) {
+                        return ans;
+                    }
+                }
+            }
         }
 
         return ans;
