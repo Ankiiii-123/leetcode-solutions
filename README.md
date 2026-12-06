@@ -82,8 +82,21 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Ankiiii-123/leetcode-solutions/tree/master/0055-jump-game) |
+| [0509-fibonacci-number](https://github.com/Ankiiii-123/leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Greedy
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/Ankiiii-123/leetcode-solutions/tree/master/0055-jump-game) |
+## Math
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Ankiiii-123/leetcode-solutions/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Ankiiii-123/leetcode-solutions/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Ankiiii-123/leetcode-solutions/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
